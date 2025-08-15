@@ -1,0 +1,17 @@
+[project]
+name = "gemini-playground"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-adk>=1.6.1",
+    "google-genai>=1.22.0",
+    "ruff>=0.12.1",
+]
+
+# Ruff configuration section to ignore the artifacts folder
+[tool.ruff]
+exclude = [
+    "artifacts",
+]
